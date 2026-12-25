@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Побег от скуфа</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="game"></canvas>
+
+<div id="hud">
+  <div class="stat">
+    <span class="label">БУРГЕРЫ</span>
+    <span class="value gold" id="gold">0</span>
+  </div>
+  <div class="stat">
+    <span class="label">ВРЕМЯ</span>
+    <span class="value" id="time">0.0</span>
+  </div>
+  <div class="stat">
+    <span class="label">ВСЕГО</span>
+    <span class="value" id="total">0</span>
+  </div>
+</div>
+
+<div id="buffs"></div>
+
+<div id="overlay">
+  <div class="panel" id="panel">
+    <h1 id="title">ПОБЕГ ОТ СКУФА</h1>
+    <p id="subtitle">Убегай от скуфа. Собирай бургеры.</p>
+
+    <div class="result" id="result"></div>
+
+    <div class="menu-stats">
+      <div class="menu-stat">
+        <span class="label">ВСЕГО БУРГЕРОВ</span>
+        <span class="value gold" id="menuTotal">0</span>
+      </div>
+      <div class="menu-stat">
+        <span class="label">РЕКОРД БУРГЕРОВ</span>
+        <span class="value" id="menuBest">0</span>
+      </div>
+    </div>
+
+    <div class="rules" id="rules">
+      <div>🕹️ <b>WASD</b> / <b>стрелки</b> / <b>палец или мышь</b> — движение</div>
+      <div>🍔 <b>+1 бургер</b> за каждую секунду выживания</div>
+      <div>🍔 Светящиеся бургеры дают <b>+5 бургеров</b></div>
+      <div>👹 Скуф ускоряется со временем и делает <b>рывки</b></div>
+      <div>🧱 Прячься за препятствиями — они его задерживают</div>
+      <div class="boosters-line">
+        ⚡ <b>Бустеры</b> на карте: <b>ускорение</b>, <b>заморозка</b>, <b>щит</b>, <b>телепорт</b>.
+        В магазине ниже можно купить усиления на следующий забег!
+      </div>
+    </div>
+
+    <div class="shop">
+      <div class="shop-title">🛒 МАГАЗИН НА ЗАБЕГ</div>
+      <div class="shop-hint">Купить — <b>двойной клик</b> (двойной тап)</div>
+      <div class="shop-list" id="shopList"></div>
+    </div>
+
+    <button id="startBtn" type="button">НАЧАТЬ ПОБЕГ</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
